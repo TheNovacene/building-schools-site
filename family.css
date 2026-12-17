@@ -1,0 +1,37 @@
+/* The Novacene family chrome: a slim strip above each site's header and a shared row in its footer.
+   Same file in every family site. Self-contained: no fonts, images or requests of its own. */
+
+.nv-strip {
+  background: #1d1a2e;
+  color: #d9d3c6;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.nv-strip-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 7px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.nv-strip a { color: #ffffff; font-weight: 600; text-decoration: none; }
+.nv-strip a:hover { text-decoration: underline; }
+.nv-strip .nv-here { text-align: right; }
+@media (max-width: 640px) {
+  .nv-strip .nv-here { display: none; }
+}
+
+.nv-family {
+  margin-top: 30px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(29, 26, 46, 0.12);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 18px;
+  font-size: 0.9rem;
+}
+.nv-family .nv-label { font-weight: 700; color: inherit; }
+.nv-family a { font-weight: 500; }
